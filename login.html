@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="km">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Facebook Login - កម្ពុជា</title>
+  <style>
+    /* ផ្នែក CSS សម្រាប់រចនាសម្រស់ */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f0f2f5; /* ប្តូរពណ៌ផ្ទៃក្រោយឱ្យស្រដៀង Facebook បន្តិច */
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .form-container {
+      width: 100%;
+      text-align: center;
+      margin-bottom: 30px;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+    }
+
+    .logo {
+      margin-bottom: 16px;
+    }
+
+    .login-form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .input-field {
+      width: 100%;
+      padding: 12px 20px;
+      border: 1px solid #dddfe2;
+      border-radius: 6px; /* ប្តូរឱ្យរាងជ្រុងបន្តិចតាមរចនាបថថ្មី */
+      font-size: 16px;
+      color: #1c1e21;
+      outline: none;
+    }
+
+    .input-field:focus {
+      border-color: #1877f2;
+      box-shadow: 0 0 0 2px #e7f3ff;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 12px;
+      background-color: #1877f2;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .submit-btn:hover {
+      background-color: #166fe5;
+    }
+
+    .forgot-password {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #1877f2;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .forgot-password:hover {
+      text-decoration: underline;
+    }
+
+    .bottom-section {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .create-account-btn {
+      width: auto;
+      padding: 0 16px;
+      line-height: 48px;
+      border: none;
+      background-color: #42b72a;
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .create-account-btn:hover {
+      background-color: #36a420;
+    }
+
+    .meta-logo {
+      display: flex;
+      align-items: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="form-container">
+      <img class="logo" alt="Facebook logo" src="https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg" width="60" height="60" />
+      
+      <form class="login-form">
+        <input class="input-field" type="text" placeholder="លេខទូរសព្ទ ឬ អ៊ីមែល" required />
+        <input class="input-field" type="password" placeholder="ពាក្យសម្ងាត់" required />
+        <button class="submit-btn" type="submit">ចូលប្រើ</button>
+      </form>
+      
+      <div class="forgot-password">
+        ភ្លេចពាក្យសម្ងាត់?
+      </div>
+    </div>
+
+    <div class="bottom-section">
+      <button class="create-account-btn">បង្កើតគណនីថ្មី</button>
+      <div class="meta-logo">
+        <img alt="Meta logo" src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Meta-Logo.png" height="20" />
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
